@@ -1,7 +1,7 @@
-# pricing-experiment
+# AcmeCorp pricing experiments
 
-Tiny demo repo for the 3ngram marketing-hero screenshots. Models the
-"Pro Light pricing experiment" thread — see `docs/pricing-tier.md`.
+A small Python sandbox for AcmeCorp pricing-tier experiments. Currently
+modeling the **Pro Light** tier — see [`docs/pricing-tier.md`](docs/pricing-tier.md).
 
 ## Layout
 
@@ -14,3 +14,7 @@ Tiny demo repo for the 3ngram marketing-hero screenshots. Models the
 ```bash
 python -m pytest tests/ -q
 ```
+
+## Open work
+
+Track what's in flight on the [issues board](https://github.com/B3dmar/acmecorp/issues).
